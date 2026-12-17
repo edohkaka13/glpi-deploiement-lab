@@ -45,3 +45,9 @@ docker compose down           # stop and remove the containers
 - Deploying a multi-container application with Docker Compose
 - Keeping passwords out of version control
 - Versioning and documenting a project with Git and GitHub
+## Screenshots
+### Dashboard
+![Dashboard](captures/dashboard.png)
+
+### Ticket
+![Ticket](captures/ticket.png)
